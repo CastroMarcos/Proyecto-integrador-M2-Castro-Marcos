@@ -1,0 +1,23 @@
+{
+  "name": "front",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "live-server",
+    "build": "webpack",
+    "dev-ubuntu": "nodemon --exec 'npm run build & npm start'",
+    "dev-win": "nodemon --exec \"npm run build & npm start\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "webpack-cli": "^7.2.1"
+  },
+  "dependencies": {
+    "axios": "^1.18.1",
+    "webpack": "^5.108.4"
+  }
+}

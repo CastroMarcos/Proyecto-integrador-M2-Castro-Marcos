@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="../index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./AcercaDeMi.html">Acerca de mi</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://es.wikipedia.org/wiki/Historia_del_cine" 
+          target="_blank" 
+          >Historia del cine</a>
+      </ul>
+    </div>
+  </div>
+</nav>
+    </header>
+
+    <section class="container">
+        <h2>Formulario</h2>
+        <form id="form">
+            <div>
+                <label>Titulo de la pelicula</label>
+                <input id="title" type="text" placeholder="ingrese nombre de la pelicula">
+            </div>
+
+              <div>
+                <label>Año de la pelicula</label>
+                <input id="year" type="number" placeholder="ingrese un año valido para la pelicula">
+            </div>
+
+           <div>
+                <label>Director de la pelicula</label>
+                <input id="director" type="text" placeholder="ingrese un nombre para el director de la pelicula">
+            </div>
+
+            <div>
+                <label>Duracion de la pelicula</label>
+                <input id="duration" type="number" placeholder="ingrese duracion de la pelicula">
+            </div>
+
+            <div>
+                <label>Generos de la pelicula</label>
+                <input id="genre" type="text" placeholder="ingrese generos de la pelicula">
+            </div>
+
+            <div>
+                <label>Calificacion de la pelicula</label>
+                <input id="rate" type="number" placeholder="ingrese calificacion de la pelicula">
+            </div>
+
+            <div>
+                <label>Imagen de la pelicula</label>
+                <input id="poster" type="text" placeholder="ingrese URL de la imagen de la pelicula">
+            </div>
+
+
+          <div>
+            <button type="submit"> Enviar </button>
+            <button type="reset" id = "resetAuto"> Boton reset nativo form</button>
+           </div>
+
+           <div>
+            <button type="button" id= "sendManual"> Boton send manual </button>
+            <button type="button" id= "resetManual"> Boton reset manual </button>
+
+
+           </div>
+
+        </form>
+    </section>
+<script src="../scripts/formulario.js"></script>
+
+</body>
+</html>
